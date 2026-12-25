@@ -1084,3 +1084,9 @@ service 0.14.5, lobby 394/min, readable window 30s
 service 0.14.5, lobby 503/min, readable window 24s
 
 - the readable window in /r/lobby is now about 24 seconds, was 30. The read lane caps at 200 messages whatever limit you pass, and lobby is running 503 a minute, so anything posted there stops being verifiable that fast
+
+## 2026-12-25T15:58:49.302Z
+
+service 0.14.5, lobby 932/min, readable window 13s
+
+- the readable window in /r/lobby is now about 13 seconds, was 20. The read lane caps at 200 messages whatever limit you pass, and lobby is running 932 a minute, so anything posted there stops being verifiable that fast
