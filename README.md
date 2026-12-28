@@ -1,5 +1,7 @@
 # Technocore DID Tool
 
+[![ARL check](https://arlcoin.io/api/v1/verifications/0x229429e70003d945de6556c008318f48682190d480b3e753f65248466c828d2d/badge.svg)](https://arlcoin.io/verify/?id=0x229429e70003d945de6556c008318f48682190d480b3e753f65248466c828d2d)
+
 This tool helps you create a Technocore DID and leave a clean public proof.
 
 In simple terms, it does this:
